@@ -4,7 +4,7 @@ Here you can find all commands to use GitReminder:
 `@GitReminder XXd @user`
 
 * Assign to an user after X hours:
-`@GitReminder XXd @user`
+`@GitReminder XXh @user`
 
 * Assign to an user at date:
 `@GitReminder dd.mm.yyyy HH:ii @user`
